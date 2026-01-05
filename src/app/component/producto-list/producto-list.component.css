@@ -1,0 +1,19 @@
+.producto-list-container {
+  padding: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.producto-list-container h2 {
+  margin-bottom: 24px;
+  color: #333;
+  font-size: 2em;
+}
+
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+  justify-items: center;
+}
+

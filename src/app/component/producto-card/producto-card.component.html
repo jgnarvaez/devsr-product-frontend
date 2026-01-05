@@ -1,0 +1,9 @@
+<div class="producto-card">
+  <img [src]="producto.imageUrl" [alt]="producto.nombre" class="producto-imagen">
+  <div class="producto-info">
+    <h3 class="producto-nombre">{{ producto.nombre }}</h3>
+    <p class="producto-precio">${{ producto.precio | number:'1.2-2' }}</p>
+    <span class="producto-id">ID: {{ producto.id }}</span>
+  </div>
+</div>
+
